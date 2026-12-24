@@ -16,6 +16,9 @@ managed = ["nicodes/komizo/*"]
 name = "Godot Addons"
 kind = "tool"
 component = "gd-playwright-cli"
+
+[workflows]
+ci = "rust-cli-native-six-platform"
 [workflows.security]
 kind = "rust-cli-native"
 daily_at_utc = "02:15"
