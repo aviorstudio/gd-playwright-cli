@@ -18,6 +18,7 @@ kind = "tool"
 component = "gd-playwright-cli"
 
 [workflows]
+merge = "ci"
 ci = "rust-cli-native-six-platform"
 [workflows.security]
 kind = "rust-cli-native"
