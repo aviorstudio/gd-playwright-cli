@@ -2,3 +2,4 @@
 /README.md text eol=lf
 /.github/workflows/security.yml text eol=lf
 /.github/workflows/ci.yml text eol=lf
+/.github/workflows/merge.yml text eol=lf
